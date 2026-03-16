@@ -157,6 +157,7 @@ The `authorization_server_metadata` block supports the following:
 
 This resource exports the following attributes in addition to the arguments above:
 
+* `callback_url` - Callback URL to register on the OAuth2 provider as an allowed redirect URI. This is where the authorization server redirects users after they complete the authorization flow.
 * `credential_provider_arn` - ARN of the OAuth2 credential provider.
 * `client_secret_arn` - ARN of the AWS Secrets Manager secret containing the client secret.
     * `secret_arn` - ARN of the secret in AWS Secrets Manager.
